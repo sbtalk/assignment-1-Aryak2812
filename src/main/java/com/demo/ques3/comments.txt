@@ -1,0 +1,1 @@
+The JDBC Code is not organised properly. The entire program could have been written in a better way

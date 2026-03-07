@@ -16,6 +16,10 @@ public class Employee {
         System.out.println("ID: " + id);
         System.out.println("Name: " + name);
         System.out.println("Salary: " + salary);
+
+        /**
+         * The above output could have been written in one println method
+         */
     }
 }
 

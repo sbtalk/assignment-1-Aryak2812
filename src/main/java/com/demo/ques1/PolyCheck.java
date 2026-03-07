@@ -9,5 +9,9 @@ public class PolyCheck {
         System.out.println("--------------------");
         System.out.println("Manager details ");
         m.display();
+
+        /**
+         *  score : 9/10
+         */
     }
 }
